@@ -1,0 +1,25 @@
+{
+  "model_name": "RandomForestClassifier (GridSearchCV)",
+  "best_params": {
+    "max_depth": 6,
+    "min_samples_leaf": 20,
+    "n_estimators": 150
+  },
+  "n_early_bets": 5,
+  "features": [
+    "early_total_stake",
+    "early_mean_stake",
+    "early_max_stake",
+    "early_std_stake",
+    "early_mean_odds",
+    "early_win_rate",
+    "early_pct_multiple",
+    "early_total_ggr",
+    "early_n_sports"
+  ],
+  "cv_roc_auc": 0.9186,
+  "test_accuracy": 0.859,
+  "test_f1": 0.8661,
+  "test_roc_auc": 0.9167,
+  "test_pr_auc": 0.8798
+}
